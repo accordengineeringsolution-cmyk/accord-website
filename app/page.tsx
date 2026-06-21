@@ -3,19 +3,18 @@ export default function Home() {
     <main className="min-h-screen bg-gray-50">
 
       {/* Navbar */}
-      <header className="flex justify-between items-center p-6 bg-white shadow sticky top-0">
+<header className="flex justify-between items-center p-6 bg-white shadow sticky top-0">
   <h1 className="text-xl font-bold text-blue-900">
     Accord Engineering
   </h1>
 
   <nav className="space-x-6 text-gray-600">
-    <a className="hover:text-blue-700" href="#">Home</a>
-    <a className="hover:text-blue-700" href="#">Services</a>
-    <a className="hover:text-blue-700" href="#">About</a>
-    <a className="hover:text-blue-700" href="#">Contact</a>
+    <a href="/" className="hover:text-blue-700">Home</a>
+    <a href="/services" className="hover:text-blue-700">Services</a>
+    <a href="/about" className="hover:text-blue-700">About</a>
+    <a href="/contact" className="hover:text-blue-700">Contact</a>
   </nav>
 </header>
-
       {/* Hero Section */}
       <section className="text-center py-24 px-6">
         <h2 className="text-4xl font-bold text-gray-900">
