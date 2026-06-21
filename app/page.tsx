@@ -3,39 +3,64 @@ export default function Home() {
     <main className="min-h-screen bg-gray-50">
 
       {/* Navbar */}
-<header className="flex justify-between items-center p-6 bg-white shadow sticky top-0">
-  <h1 className="text-xl font-bold text-blue-900">
+<header className="flex justify-between items-center px-8 py-5 bg-white shadow-md sticky top-0 z-50">
+
+  <h1 className="text-xl font-bold text-blue-900 tracking-wide">
     Accord Engineering
   </h1>
 
-  <nav className="space-x-6 text-gray-600">
-    <a href="/" className="hover:text-blue-700">Home</a>
-    <a href="/services" className="hover:text-blue-700">Services</a>
-    <a href="/about" className="hover:text-blue-700">About</a>
-    <a href="/contact" className="hover:text-blue-700">Contact</a>
+  <nav className="flex gap-6 text-gray-600 font-medium">
+
+    <a href="/" className="hover:text-blue-700 transition">
+      Home
+    </a>
+
+    <a href="/services" className="hover:text-blue-700 transition">
+      Services
+    </a>
+
+    <a href="/about" className="hover:text-blue-700 transition">
+      About
+    </a>
+
+    <a href="/contact" className="hover:text-blue-700 transition">
+      Contact
+    </a>
+
   </nav>
+
 </header>
       {/* Hero Section */}
-      <section className="text-center py-24 px-6">
-        <h2 className="text-4xl font-bold text-gray-900">
-          Engineering Precision for Solar & Construction Projects
-        </h2>
+      <section className="text-center py-28 px-6 bg-gradient-to-b from-white to-gray-50">
 
-        <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-          We provide PV permit design, CAD drafting, and engineering support
-          for solar installers and contractors across the US.
-        </p>
+  <h2 className="text-5xl font-bold text-gray-900 leading-tight">
+    Engineering Precision for Solar & Construction Projects
+  </h2>
 
-        <div className="mt-6 space-x-4">
-          <button className="bg-blue-700 text-white px-6 py-2 rounded">
-            Get a Quote
-          </button>
+  <p className="mt-6 text-gray-600 max-w-2xl mx-auto text-lg">
+    We deliver PV permit designs, CAD drafting, and engineering support
+    for solar installers, EPC firms, and contractors across the US.
+  </p>
 
-          <button className="border border-blue-700 text-blue-700 px-6 py-2 rounded">
-            Our Services
-          </button>
-        </div>
-      </section>
+  <div className="mt-8 flex justify-center gap-4">
+
+    <a
+      href="/contact"
+      className="bg-blue-700 text-white px-6 py-3 rounded-lg hover:bg-blue-800 transition"
+    >
+      Get a Quote
+    </a>
+
+    <a
+      href="/services"
+      className="border border-blue-700 text-blue-700 px-6 py-3 rounded-lg hover:bg-blue-50 transition"
+    >
+      Our Services
+    </a>
+
+  </div>
+
+</section>
 {/* Services Section */}
 <section className="py-20 px-6 bg-white">
   <h2 className="text-3xl font-bold text-center mb-12">
